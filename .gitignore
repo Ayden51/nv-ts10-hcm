@@ -23,4 +23,5 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
 # Raw data
-scripts/data/
+data/raw/
+data/processed/
